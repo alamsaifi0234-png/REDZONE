@@ -1,1 +1,0 @@
-import type { CapacitorConfig } from '@capacitor/cli'; const config: CapacitorConfig = { appId:'com.redzone.tournaments', appName:'REDZONE', webDir:'dist' }; export default config;
